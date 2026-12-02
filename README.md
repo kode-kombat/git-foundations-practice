@@ -33,14 +33,6 @@ The fetch lab uses a local bare repository in place of a hosted service, so ther
 
 Videos: [Kode Kombat](https://www.youtube.com/channel/UClDyds7ubexZBdHkPNEJ_4w). MIT-licensed code. This repository contains practice material, not the private production studio, credentials or generated narration.
 
-## Pilot video release schedule
+## Video availability
 
-One video per day at 09:00 Toronto time (UTC−05:00), December 2–4, 2026. These links become public at the scheduled times. The exercises above are available now.
-
-| Date | Video |
-|---|---|
-| December 2 | [I Saved the File. Why Didn’t Git Commit It?](https://youtu.be/9ljKbfuJPsc) |
-| December 3 | [Why Did My Code Disappear When I Switched Git Branches?](https://youtu.be/sjf7YT4R72g) |
-| December 4 | [Git Fetch Worked. Why Didn’t My Files Change?](https://youtu.be/Uy5UcgNUWUU) |
-
-[Complete Git playlist](https://www.youtube.com/playlist?list=PLGwddMsube4s).
+The previous pilot videos have been removed. These standalone exercises remain available.
