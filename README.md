@@ -1,19 +1,23 @@
-# Tutorial Studio — Git Practice
+# Kode Kombat — Git Practice
 
-The public, runnable companion to Kode Kombat’s Git foundations pilot. Only Git and Bash are required. These are original teaching exercises; fictional names label example people and require no story knowledge.
+The public, runnable companion to Kode Kombat’s Git foundations series. Only Git and Bash are required. These are original teaching exercises; fictional names label example people and require no story knowledge.
 
 ```sh
 git clone https://github.com/kode-kombat/git-foundations-practice.git
 cd git-foundations-practice
 ```
 
-Stay in this checkout when running a preparation command. In the fetch video, “Tutorial Studio project folder” means this public companion project’s root; you do not need the private video-production application. The script path shown in that video is included here exactly.
+Stay in this checkout when running a preparation command. This is the public companion; you do not need the private production studio.
 
 | Video / lab | Practice | Prepare a fresh local exercise |
 |---|---|---|
 | 07: I saved the file. Why didn’t Git commit it? | [Prepared versus saved file](labs/07-staging.md) | `bash prepare.sh 07` |
 | 08: Why did my code disappear when I switched Git branches? | [Two branches, two versions](labs/08-branches.md) | `bash prepare.sh 08` |
 | 09: Git fetch worked. Why didn’t my files change? | [Fetch versus integration](labs/09-fetch.md) | `bash scripts/git-playground/09-remotes.sh --prepare` |
+| 10: Merge conflicts | [Resolve the intended result](labs/10-conflicts.md) | `bash scripts/git-playground/10-merge-conflicts.sh --prepare` |
+| 11: Rejected push | [Preserve a teammate’s update](labs/11-rejected-push.md) | `bash scripts/git-playground/11-rejected-push.sh --prepare` |
+| 12: Stash | [Tracked and untracked changes](labs/12-stash.md) | `bash scripts/git-playground/12-stash.sh --prepare` |
+| 13: Practice lab | [Preserve both contributions](labs/13-practice.md) | `bash scripts/git-playground/13-practice-lab.sh --prepare` |
 
 Each preparation command creates a new temporary folder, configures identities only inside its practice repositories, prints the exact `cd` command and leaves that folder available. It does not modify your projects or global Git configuration, contact GitHub, require credentials, or push anything online. You can delete the printed practice folder manually when finished. Do not run the lesson’s displayed commands inside an unrelated repository.
 
